@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Customer Support Assistant</title>
+
+<script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js"
+data-site-key="tpk_ChYyTWMQ0J5lUlK9LYEwuGkw" defer></script>
+
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+header {
+  background: #0f172a;
+  color: white;
+  padding: 24px;
+  text-align: center;
+}
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+.hero {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #00000008;
+}
+.notice {
+  background: #dbeafe;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #64748b;
+  font-size: 14px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <strong>SUPPORT CONNECT</strong>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>How can we help you today?</h1>
+    <p>Instant AI-powered customer support using TensorPass AI Connect.</p>
+  </section>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Account Support</h2>
+      <p>Get guidance on login issues, account access and security.</p>
+    </div>
+    <div class="card">
+      <h2>Technical Support</h2>
+      <p>Troubleshoot common browser, connectivity and software issues.</p>
+    </div>
+    <div class="card">
+      <h2>Billing Support</h2>
+      <p>Understand common payment and subscription problems.</p>
+    </div>
+  </div>
+
+  <div class="notice">
+    <strong>Try our AI assistant</strong>
+    <p>Open the chat button to ask a question.
+    This demonstration uses TensorPass AI Connect
+    to provide AI-powered assistance.</p>
+    <p>Please do not enter passwords, payment details
+    or other sensitive information.</p>
+  </div>
+</main>
+
+<aiconnect-chat
+  variant="popup"
+  heading="Support Connect"
+  system="You are a professional customer support assistant for a demonstration help center. Help users troubleshoot account access, browser issues, connectivity and common billing questions. Ask clarifying questions when needed. Give concise step-by-step instructions. Never request passwords, API keys or payment details. Do not invent company policies or claim to access customer accounts. Clearly explain when human support is necessary.">
+</aiconnect-chat>
+
+<footer>
+  Built by Emanuel Youssef |
+  Powered by TensorPass AI Connect |
+  Independent demonstration project
+</footer>
+
+</body>
+</html>
